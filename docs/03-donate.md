@@ -39,7 +39,7 @@ Important: The vesting contracts only support ETH and ERC20 tokens, and cannot c
 - Multisig: [0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=matic:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
 
 ### Robinhood Chain
-- Donation address: [0x2Dc2234a0C2E8a5e378130567B50d160637f946A](https://robinhoodchain.blockscout.com/address/0x2Dc2234a0C2E8a5e378130567B50d160637f946A)
+- Multisig: [0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=robinhood:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
 
 ### Scroll
 - Multisig: [0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=scr:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
@@ -48,7 +48,7 @@ Important: The vesting contracts only support ETH and ERC20 tokens, and cannot c
 - Multisig: [0x700fccD433E878F1AF9B64A433Cb2E09f5226CE8](https://safe.shape.network/balances?safe=shape:0x700fccD433E878F1AF9B64A433Cb2E09f5226CE8)
 
 ### zkSync
-- Multisig: [0x9fb5F754f5222449F98b904a34494cB21AADFdf8](https://app.safe.global/balances?safe=zksync:0x9fb5F754f5222449F98b904a34494cB21AADFdf8)
+- Multisig: [0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=zksync:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
 
 ### Zora
 - Multisig: [0x32e3C7fD24e175701A35c224f2238d18439C7dBC](https://safe.optimism.io/balances?safe=zora:0x32e3C7fD24e175701A35c224f2238d18439C7dBC)
