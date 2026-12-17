@@ -185,6 +185,10 @@ Safe official documentation: [https://docs.safe.global/](https://docs.safe.globa
 - re.al
   - Deprecated:
     - [PGv2 Donations: 0x0E140Adb0a70569f0A8b3d48ab8c8c580939a120](https://safe.re.al/transactions/queue?safe=re-al%3A0x0E140Adb0a70569f0A8b3d48ab8c8c580939a120)
+- Robinhood Chain
+  - [PG Security Level 2 (Donation claimer): 0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=robinhood:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
+  - Deprecated:
+    - [PGv2 Donations: 0x2Dc2234a0C2E8a5e378130567B50d160637f946A](https://robinhoodchain.blockscout.com/address/0x2Dc2234a0C2E8a5e378130567B50d160637f946A)
 - Scroll
   - [PG Security Level 2 (Donation claimer): 0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=scr:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
   - [PG Director's 2/3: 0xccccEbdBdA2D68bABA6da99449b9CA41Dba9d4FF](https://app.safe.global/balances?safe=scr:0xccccEbdBdA2D68bABA6da99449b9CA41Dba9d4FF)
@@ -200,7 +204,8 @@ Safe official documentation: [https://docs.safe.global/](https://docs.safe.globa
     - [Pilot Donations: 0xD8cd6E414B28085E186968ee25cBba78dc28D6aa](https://safe.optimism.io/balances?safe=zora:0xD8cd6E414B28085E186968ee25cBba78dc28D6aa)
     - [PG Bridge 2/3: 0x9d7c1E5De5e491Eb8DbB7a5043993F4524D537C4](https://safe.optimism.io/balances?safe=zora:0x9d7c1E5De5e491Eb8DbB7a5043993F4524D537C4)
 - ZKsync
-  - [PGv2 Donations: 0x9fb5F754f5222449F98b904a34494cB21AADFdf8](https://app.safe.global/balances?safe=zksync:0x9fb5F754f5222449F98b904a34494cB21AADFdf8)
+  - [PG Security Level 2 (Donation claimer): 0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79](https://app.safe.global/balances?safe=zksync:0xdddd576bAF106bAAe54bDE40BCac602bB4a7cf79)
   - [PG Director's 2/3: 0xccccEbdBdA2D68bABA6da99449b9CA41Dba9d4FF](https://app.safe.global/balances?safe=zksync:0xccccEbdBdA2D68bABA6da99449b9CA41Dba9d4FF)
   - Deprecated:
+    - [PGv2 Donations: 0x9fb5F754f5222449F98b904a34494cB21AADFdf8](https://app.safe.global/balances?safe=zksync:0x9fb5F754f5222449F98b904a34494cB21AADFdf8)
     - [PG Director's 2/3: 0x42b6846549aC160a5c607193CC9d481ebb79edc7](https://app.safe.global/balances?safe=zksync:0x42b6846549aC160a5c607193CC9d481ebb79edc7)
